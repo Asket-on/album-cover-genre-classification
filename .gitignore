@@ -1,0 +1,10 @@
+data/manifest.csv
+data/manifest_split.csv
+data/eda_summary.md
+data/image_samples/
+models/
+*.pkl
+*.pth
+*.pt
+__pycache__/
+.ipynb_checkpoints/
